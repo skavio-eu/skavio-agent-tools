@@ -1,0 +1,18 @@
+# Dependabot (proposal 2026-11-28, security task): weekly dependency PRs, minor/patch grouped, security updates grouped.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/examples/x402-safe-buyer"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "05:00"
+      timezone: "Europe/Prague"
+    open-pull-requests-limit: 5
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+      npm-minor-patch:
+        update-types: ["minor", "patch"]
