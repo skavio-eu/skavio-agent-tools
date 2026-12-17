@@ -40,7 +40,7 @@
           "audio_transcribe"
         ],
         "pricing": "https://getskavio.com/agent-tools/api/pricing",
-        "provider_note": "Google search via DeepSeek/Serper providers and optional DeepSeek interpretation; extra costs quoted when used",
+        "provider_note": "Google search via Serper and optional Claude interpretation; extra costs quoted when used",
         "creditFunding": "Prepaid company credits: card top-up ($5-$500 USD) via https://getskavio.com/agent-tools/dashboard.html or native USDC, only for correctly bound authenticated processing jobs. Not for four standalone x402 proof/DNS calls."
       },
       "documentation": "https://getskavio.com/x402/docs/",
