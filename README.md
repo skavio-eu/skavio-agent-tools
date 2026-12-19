@@ -2,7 +2,7 @@
 
 **New customer MCP access (9 November 2026):** [Open the Agent Tools Dashboard](https://getskavio.com/agent-tools/dashboard.html) to register a company or select **Continue with Skavio account** using a verified main Skavio login. Existing Agent Tools company accounts must be explicitly linked after signing in to **both** accounts; matching email alone never grants access. Issue an Agent Tools API key and connect to **`https://getskavio.com/agent-tools/mcp`**. Main website credits and Agent Tools company wallets are separate and are **not** merged. The old `/processing/mcp` requires operator-provisioned access; it is not self-service. [Live API guide](https://getskavio.com/agent-tools/docs.html). A real external customer-funded card-to-delivered-MCP-job workflow is not yet independently verified.
 
-Invoice, receipt and bank statement extraction: We process documents issued in the United States and the European Union. Unusable documents (unreadable, rotated or from outside the US and EU) are returned and not charged.
+Invoice and receipt extraction: We process documents issued in the United States and the European Union. Unusable documents (unreadable, rotated or from outside the US and EU) are returned and not charged.
 
 
 
