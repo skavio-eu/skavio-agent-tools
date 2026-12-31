@@ -10,7 +10,8 @@
   "dependencies": {
     "@x402/fetch": "2.32.0",
     "@x402/evm": "2.32.0",
-    "viem": "^2.58.8"
+    "viem": "^2.58.18"
   },
+  "overrides": {"ws": "^8.23.4"},
   "engines": {"node": ">=22"}
 }
